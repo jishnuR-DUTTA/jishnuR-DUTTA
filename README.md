@@ -3,7 +3,11 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 *SWARM.*
+-Computer Science and Engineering undergraduate specializing in Data Science, with hands-on experience in agentic
+AI, machine learning, natural language processing, data engineering, and full-stack development. Skilled in Python,
+SQL, LLM integration, API development, and workflow automation, with experience building and deploying AI-driven
+applications and data-driven solutions
+-SWARM
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
