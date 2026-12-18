@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>SWARM.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -16,9 +16,6 @@
 </p> -->
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=jishnur-dutta&theme=github-dark&mode=dark" alt="jishnur-dutta's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=jishnur-dutta&theme=github-dark&mode=dark" alt="jishnur-dutta's Activity Graph" />
 </p>
 
 ## 🛠️ Languages & Tools
