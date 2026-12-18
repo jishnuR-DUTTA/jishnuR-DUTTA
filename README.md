@@ -10,7 +10,7 @@
   <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jishnur-dutta"><img src="https://www.gitskins.com/api/section/stats?username=jishnur-dutta&theme=github-dark&mode=dark" alt="jishnur-dutta's GitHub Stats" width="49%" /></a> -->
   <img src="https://streak-stats.demolab.com/?user=jishnur-dutta&theme=nightowl&hide_border=true&cache_seconds=86400" alt="jishnur-dutta's GitHub Streak"  />
 </p>
-
+<rect xmlns="http://www.w3.org/2000/svg" width="860" height="260" rx="20" fill="url(#gs-stats-jishnur-dutta-github-dark-dark-bg)"/>
 <!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=jishnur-dutta&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
