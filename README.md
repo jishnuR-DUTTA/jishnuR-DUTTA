@@ -7,12 +7,12 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=jishnur-dutta&theme=nightowl&hide_border=true&cache_seconds=86400" alt="jishnur-dutta's GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=jishnur-dutta&theme=nightowl&hide_border=true&cache_seconds=3600" alt="jishnur-dutta's GitHub Streak" />
 </p>
 
-<!-- Profile Signal Card (live GitSkins stats) -->
+<!-- Profile Signal Card (live GitSkins stats with cache-buster) -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=jishnur-dutta&theme=github-dark&mode=dark" alt="jishnur-dutta's Profile Signal Stats" />
+  <img src="https://www.gitskins.com/api/section/stats?username=jishnur-dutta&theme=github-dark&mode=dark&v=2" alt="jishnur-dutta's Profile Signal Stats" />
 </p>
 
 ## 🛠️ Languages & Tools
